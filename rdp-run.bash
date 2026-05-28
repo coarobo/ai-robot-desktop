@@ -10,4 +10,4 @@ docker run \
 --shm-size=512m \
 --privileged \
 $* \
-registry.gitlab.com/coarobo/workspaces/ai-robot-book/ai-robot-desktop/ai-robot-image:latest
+registry.gitlab.com/coarobo/panasonic/ai-robot-desktop/ai-robot-image:latest

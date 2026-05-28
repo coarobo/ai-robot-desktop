@@ -1,6 +1,6 @@
 # AI Robot Desktop
 
-> **Note:** This project is privately hosted on GitLab at [coarobo/workspaces/ai-robot-book/ai-robot-desktop](https://gitlab.com/coarobo/workspaces/ai-robot-book/ai-robot-desktop) for development and publicly mirrored on GitHub at [coarobo/ai-robot-desktop](https://github.com/coarobo/ai-robot-desktop) for usage.
+> **Note:** This project is privately hosted on GitLab at [coarobo/panasonic/ai-robot-desktop](https://gitlab.com/coarobo/panasonic/ai-robot-desktop) for development and publicly mirrored on GitHub at [coarobo/ai-robot-desktop](https://github.com/coarobo/ai-robot-desktop) for usage.
 > Only developers with write access to the repository on GitLab can push new code or images.
 
 AI Robot Desktop enables users to run ROS 2 simulations inside a Docker container via a VNC desktop.
@@ -29,12 +29,12 @@ This fork, renamed `ai-robot-desktop`, brings minor corrections and enhancements
         ```
     1.  If you are a developer, clone the Git repository from GitLab (private access):
         ```bash
-        git clone --recursive https://gitlab.com/coarobo/workspaces/ai-robot-book/ai-robot-desktop.git
+        git clone --recursive https://gitlab.com/coarobo/panasonic/ai-robot-desktop.git
         ```
 2.  Pull the `latest` image from the Docker registry on GitLab (public access):
     ```bash
-    docker login -u "gitlab+deploy-token-1977716" -p "SCh-JaCU2cdHoaQ6_YHY" registry.gitlab.com/coarobo/workspaces/ai-robot-book/ai-robot-desktop
-    docker pull registry.gitlab.com/coarobo/workspaces/ai-robot-book/ai-robot-desktop/ai-robot-image:latest
+    docker login -u "gitlab+deploy-token-1977716" -p "SCh-JaCU2cdHoaQ6_YHY" registry.gitlab.com/coarobo/panasonic/ai-robot-desktop
+    docker pull registry.gitlab.com/coarobo/panasonic/ai-robot-desktop/ai-robot-image:latest
     ```
 3.  Run the Docker container:
     ```bash
@@ -54,7 +54,7 @@ This fork, renamed `ai-robot-desktop`, brings minor corrections and enhancements
         ```
     1.  If you are a developer, clone the Git repository from GitLab (private access):
         ```bash
-        git clone --recursive https://gitlab.com/coarobo/workspaces/ai-robot-book/ai-robot-desktop.git
+        git clone --recursive https://gitlab.com/coarobo/panasonic/ai-robot-desktop.git
         ```
 2.  Build the Docker image:
     ```bash
@@ -63,6 +63,6 @@ This fork, renamed `ai-robot-desktop`, brings minor corrections and enhancements
     ```
 3.  Push a newer `latest` image to the Docker registry on GitLab (private access):
     ```bash
-    docker login registry.gitlab.com/coarobo/workspaces/ai-robot-book/ai-robot-desktop
-    docker push registry.gitlab.com/coarobo/workspaces/ai-robot-book/ai-robot-desktop/ai-robot-image:latest
+    docker login registry.gitlab.com/coarobo/panasonic/ai-robot-desktop
+    docker push registry.gitlab.com/coarobo/panasonic/ai-robot-desktop/ai-robot-image:latest
     ```
