@@ -1,13 +1,14 @@
 # AI Robot Desktop
 
 AI Robot Desktop enables users to run ROS 2 simulations inside a Docker container via a VNC desktop.
-This repository was forked from [AI-Robot-Book/docker-ros2-desktop-ai-robot-book](https://github.com/AI-Robot-Book/docker-ros2-desktop-ai-robot-book), which provides a containerized environment and teaching materials for the book *｢ROS2とPythonで作って学ぶAIロボット入門｣* (also known as *"AI Robot Book"*) published by Kodansha and written by Kosei Demura, Yoshinobu Hagiwara, Yasuhiro Masutani, and Jeffrey Too Chuan Tan.
-This fork, renamed `ai-robot-desktop`, includes minor corrections and enhancements made by [Coarobo GK](https://coarobo.com/) for deploying the original materials in a cloud environment.
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue)](LICENSE)
 [![ROS 2](https://img.shields.io/badge/ROS_2-Foxy-blue?logo=ros&logoColor=white)](https://docs.ros.org/en/foxy/)
 [![Ubuntu](https://img.shields.io/badge/Ubuntu-20.04-blue?logo=ubuntu&logoColor=white)](https://releases.ubuntu.com/focal/)
 [![Docker](https://img.shields.io/badge/Docker-Image-blue?logo=docker&logoColor=white)](https://www.docker.com/)
+
+This repository was forked from [AI-Robot-Book/docker-ros2-desktop-ai-robot-book](https://github.com/AI-Robot-Book/docker-ros2-desktop-ai-robot-book), which provides a containerized environment and teaching materials for the book *｢ROS2とPythonで作って学ぶAIロボット入門｣* (also known as *"AI Robot Book"*) published by Kodansha and written by Kosei Demura, Yoshinobu Hagiwara, Yasuhiro Masutani, and Jeffrey Too Chuan Tan.
+This fork, renamed `ai-robot-desktop`, includes minor corrections and enhancements made by [Coarobo GK](https://coarobo.com/) for deploying the original materials in a cloud environment.
 
 > [!NOTE]
 > This project is privately hosted on GitLab at [coarobo/panasonic/ai-robot-desktop](https://gitlab.com/coarobo/panasonic/ai-robot-desktop) for development and publicly mirrored on GitHub at [coarobo/ai-robot-desktop](https://github.com/coarobo/ai-robot-desktop) for usage.
@@ -28,7 +29,7 @@ This fork, renamed `ai-robot-desktop`, includes minor corrections and enhancemen
 - `ARCHITECTURE.md`: [AI-Robot-Book/docker-ros2-desktop-ai-robot-book/ARCHITECTURE.md](https://github.com/AI-Robot-Book/docker-ros2-desktop-ai-robot-book/blob/ed9bbe1420c790f4934ea0d9bb0918cd969d907f/ARCHITECTURE.md)
 - `DEVELOPMENT.md`: [AI-Robot-Book/docker-ros2-desktop-ai-robot-book/DEVELOPMENT.md](https://github.com/AI-Robot-Book/docker-ros2-desktop-ai-robot-book/blob/ed9bbe1420c790f4934ea0d9bb0918cd969d907f/DEVELOPMENT.md)
 
-## 🔧 Initial Setup
+## 📦 Installation Steps
 
 1. Clone the Git repository:
    1. If you are a user, clone the Git repository from GitHub (public access):
@@ -68,7 +69,7 @@ Two other scripts run the same image, and each script opens its own ports:
 > Build the image with `build.bash` and never with `make`.
 > The `Makefile` predates the ROS 2 image, and its targets can delete `Dockerfile` or generate it again from `Dockerfile.j2`, which holds no ROS 2.
 
-1. Clone the Git repository, as in the first step of [Initial Setup](#-initial-setup).
+1. Clone the Git repository, as in the first step of the [Installation Steps](#-installation-steps).
 2. Build the Docker image:
    ```bash
    cd ai-robot-desktop/
@@ -79,3 +80,7 @@ Two other scripts run the same image, and each script opens its own ports:
    docker login registry.gitlab.com/coarobo/panasonic/ai-robot-desktop
    docker push registry.gitlab.com/coarobo/panasonic/ai-robot-desktop/ai-robot-image:latest
    ```
+
+## ⚖️ Software License
+
+This project is licensed under the Apache License 2.0, whose full text is in [`LICENSE`](LICENSE).
